@@ -1,0 +1,22 @@
+{
+  "workspace": {
+    "id": "6688ddbf-f472-4e17-b82d-f838c1c6ffad"
+  },
+  "entities": {
+    "collections": [
+      "../postman/collections/Remote Services API v1.2.0 - Test Suite_60738156-26cf4092-589d-48bb-b97e-c6b41a81a3c8.postman_collection.json",
+      "../postman/collections/Vehicle Status API v1.0.3_60738156-27a1ea49-145e-4839-9217-658e635a3b89.postman_collection.json",
+      "../postman/collections/Remote Services API v1.5.0 - FINAL_60738156-3c89e2d8-d756-4619-9fff-080831be020e.postman_collection.json",
+      "../postman/collections/Vehicle Status_60738156-6ee56b19-b053-4b8b-ab29-460a770f7242.postman_collection.json",
+      "../postman/collections/Remote Services API v1.2.0_60738156-b5a45e76-b410-41de-a906-2106ab5cf7bb.postman_collection.json",
+      "../postman/collections/Remote Services API v2.0.0 - Alpha_60738156-b8eb444e-05ae-4244-9c35-0525117b65ee.postman_collection.json",
+      "../postman/collections/Remote Services API v1.0.0_60738156-febe975b-46a9-44fd-ad8f-76fa977be107.postman_collection.json"
+    ],
+    "environments": [
+      "../postman/environments/Demo Data Environment_60738156-34573ecc-3a63-4f84-bfea-a757e2824df7.postman_environment.json"
+    ],
+    "specs": [],
+    "flows": [],
+    "globals": []
+  }
+}
